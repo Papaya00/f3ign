@@ -1,8 +1,8 @@
 /* Main */
 
 body {
+background-image: url('/storage/roses.gif');
 background-color: #000;
-background-image: url('https://f3ign.com/storage/roses.gif');
 font-family: verdana;
 background-size: 102px;
 background-position: center;
